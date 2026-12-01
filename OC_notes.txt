@@ -1,0 +1,27 @@
+Open Commute
+note:
+- go from a point to another point fast
+- A -> B
+- what if we add stops
+- A -> B -> C
+- multi modal method (multiple transport)
+- goal:
+	- A to B
+	- input location
+	- find a way to get to bus stop in the area
+	- drop off in a bus area near the destination
+	- walk -> bus -> walk
+- bus train ferry, bigger goal: from here to Ikea bei hai
+- elevation calculation for cycling
+- avoid big car roads
+- for stops:
+	1- leave by 19:00 in middle stop
+	- 1830 would be picked, 1903 would be ignored
+	- margin
+	2- calculate how long middle stop takes to leave
+	-list of bus departing
+	-list of times to depart
+
+ideas:
+- dependency injection
+- map api uses rapid bus api to get bus times
