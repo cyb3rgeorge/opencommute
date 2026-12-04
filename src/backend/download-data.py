@@ -2,13 +2,14 @@ import requests
 import zipfile
 import io
 from pathlib import Path
+from datetime import date
 
 category = "rapid-bus-penang"
 
 URL = f"https://api.data.gov.my/gtfs-static/prasarana?category={category}"
 
 DATA_DIR = (
-    Path(__file__).parents[2] / "data" / "penang" / "rapid-bus-penang"
+    Path(__file__).parents[2] / "data" / "rapid-bus" / "penang" / str(date.today())
 )
 
 response = requests.get(URL, timeout=60)
